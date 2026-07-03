@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 模型文件（大文件，需单独下载）
+models/
+
+# 数据目录（用户产生，非源码）
+data/chroma_db/
+data/articles/
+data/cleaned/
+data/*.log
+data/*.json
+
+# IDE
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.bak

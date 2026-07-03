@@ -1,0 +1,33 @@
+models:
+  embedding:
+    candidates:
+    - bge-m3:latest
+    - bge-large-zh-v1.5
+    current: bge-m3:latest
+  llm:
+    candidates:
+    - qwen3:8b
+    - qwen2.5:7b
+    - qwen2.5-coder:14b
+    - qwen2.5:0.5b
+    - deepseek-coder-v2:16b
+    - gemma4:12b
+    current: qwen14b:latest
+  reranker:
+    candidates:
+    - models/bge-reranker-base
+    current: models/bge-reranker-base
+split:
+  custom_markers:
+  - '******************'
+  max_context_chars: 32000
+  max_section_length: 2000
+  min_section_length: 600
+  overlap_length: 150
+  smart_heading_detection: true
+  smart_rules:
+    exclude_body_starters: true
+    exclude_comma_endings: true
+    exclude_numbered_lines: true
+    max_title_length: 50
+    min_title_length: 3
